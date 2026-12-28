@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:03:04.000Z",
+ "updatedAt": "2026-12-28T08:19:49.000Z",
  "note": "Closed bars only, oldest first, t = bar open (unix s). A failed file keeps its last good content and its own older updatedAt.",
  "files": [
   {
@@ -595,6 +595,143 @@
    "lastBarT": 1798329600,
    "ok": true,
    "error": null
+  },
+  {
+   "file": "KRAKEN_BTCUSD_15m.json",
+   "symbol": "KRAKEN:BTCUSD",
+   "interval": "15m",
+   "bars": 720,
+   "lastBarT": 1798444800,
+   "ok": true,
+   "error": null,
+   "group": "15m"
+  },
+  {
+   "file": "BINANCE_ETHUSDT_15m.json",
+   "symbol": "BINANCE:ETHUSDT",
+   "interval": "15m",
+   "bars": 500,
+   "lastBarT": 1798444800,
+   "ok": true,
+   "error": null,
+   "group": "15m"
+  },
+  {
+   "file": "BINANCE_SOLUSDT_15m.json",
+   "symbol": "BINANCE:SOLUSDT",
+   "interval": "15m",
+   "bars": 500,
+   "lastBarT": 1798444800,
+   "ok": true,
+   "error": null,
+   "group": "15m"
+  },
+  {
+   "file": "BINANCE_XRPUSDT_15m.json",
+   "symbol": "BINANCE:XRPUSDT",
+   "interval": "15m",
+   "bars": 500,
+   "lastBarT": 1798444800,
+   "ok": true,
+   "error": null,
+   "group": "15m"
+  },
+  {
+   "file": "BINANCE_DOGEUSDT_15m.json",
+   "symbol": "BINANCE:DOGEUSDT",
+   "interval": "15m",
+   "bars": 500,
+   "lastBarT": 1798444800,
+   "ok": true,
+   "error": null,
+   "group": "15m"
+  },
+  {
+   "file": "BINANCE_BTCUSDT_1D.json",
+   "symbol": "BINANCE:BTCUSDT",
+   "interval": "1D",
+   "bars": 400,
+   "lastBarT": 1798329600,
+   "ok": true,
+   "error": null,
+   "group": "trend"
+  },
+  {
+   "file": "KRAKEN_PF_XAUUSD_1D.json",
+   "symbol": "KRAKEN:PF_XAUUSD",
+   "interval": "1D",
+   "bars": 145,
+   "lastBarT": 1798329600,
+   "ok": true,
+   "error": null,
+   "group": "trend",
+   "proxyFor": "OANDA:XAUUSD"
+  },
+  {
+   "file": "KRAKEN_PF_SPYXUSD_1D.json",
+   "symbol": "KRAKEN:PF_SPYXUSD",
+   "interval": "1D",
+   "bars": 371,
+   "lastBarT": 1798329600,
+   "ok": true,
+   "error": null,
+   "group": "trend",
+   "proxyFor": "SP:SPX"
+  },
+  {
+   "file": "KRAKEN_PF_QQQXUSD_1D.json",
+   "symbol": "KRAKEN:PF_QQQXUSD",
+   "interval": "1D",
+   "bars": 371,
+   "lastBarT": 1798329600,
+   "ok": true,
+   "error": null,
+   "group": "trend",
+   "proxyFor": "NASDAQ:NDX"
+  },
+  {
+   "file": "KRAKEN_PF_NVDAXUSD_1D.json",
+   "symbol": "KRAKEN:PF_NVDAXUSD",
+   "interval": "1D",
+   "bars": 313,
+   "lastBarT": 1798329600,
+   "ok": true,
+   "error": null,
+   "group": "trend",
+   "proxyFor": "NASDAQ:NVDA"
+  },
+  {
+   "file": "KRAKEN_PF_AAPLXUSD_1D.json",
+   "symbol": "KRAKEN:PF_AAPLXUSD",
+   "interval": "1D",
+   "bars": 311,
+   "lastBarT": 1798329600,
+   "ok": true,
+   "error": null,
+   "group": "trend",
+   "proxyFor": "NASDAQ:AAPL"
+  },
+  {
+   "file": "KRAKEN_PF_GOOGLXUSD_1D.json",
+   "symbol": "KRAKEN:PF_GOOGLXUSD",
+   "interval": "1D",
+   "bars": 314,
+   "lastBarT": 1798329600,
+   "ok": true,
+   "error": null,
+   "group": "trend",
+   "proxyFor": "NASDAQ:GOOGL"
+  },
+  {
+   "file": "KRAKEN_PF_TSLAXUSD_1D.json",
+   "symbol": "KRAKEN:PF_TSLAXUSD",
+   "interval": "1D",
+   "bars": 315,
+   "lastBarT": 1798329600,
+   "ok": true,
+   "error": null,
+   "group": "trend",
+   "proxyFor": "NASDAQ:TSLA"
   }
  ]
 }
